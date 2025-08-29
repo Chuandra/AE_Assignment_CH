@@ -1,6 +1,7 @@
 #include <stdio.h>
 
 int main(){
-	printf("Hello there, my name is Christian Chandra");
+	printf("Hello there, my name is Christian Chandra Winata");
+	printf("\nMy go-to programming languange is C");
 	return 0;
 }
