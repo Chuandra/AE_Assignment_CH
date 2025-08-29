@@ -2,7 +2,6 @@
 
 int main(){
 	printf("Hello there, my name is Christian Chandra Winata");
-	printf("\nMy go-to programming languange is C");
-	printf("\n\n\n\nEnd of code lines.");
+	printf("\nMy go-to programming languange is C.\n");
 	return 0;
 }
